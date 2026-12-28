@@ -394,3 +394,14 @@
 .legal-doc tr:last-child td {
   border-bottom: 0;
 }
+
+/* Exact wallpaper background choices, not a page theme. */
+.wallpaper-theme {
+  --wallpaper-black: #000000;
+  --wallpaper-white: #ffffff;
+  --wallpaper-coral: #ff6b6b;
+  --wallpaper-teal: #4ecdc4;
+  --wallpaper-orange: #ffb347;
+  --wallpaper-lime: #7fff00;
+  --wallpaper-violet: #9b59ff;
+}

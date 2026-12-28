@@ -15,6 +15,7 @@ const NAV = [
   { href: "/#pricing", label: "Pricing" },
   { href: "/#faq", label: "FAQ" },
   { href: "/security", label: "Security" },
+  { href: "/wallpaper", label: "Wallpaper" },
 ];
 
 export function BeeLogo({ className }: { className?: string }) {
@@ -135,6 +136,7 @@ export function LandingFooter() {
               <FooterLink href="/#pricing">Pricing</FooterLink>
               <FooterLink href="/#faq">FAQ</FooterLink>
               <FooterLink href="/security">Security</FooterLink>
+              <FooterLink href="/wallpaper">Wallpaper</FooterLink>
             </FooterColumn>
             <FooterColumn title="Links">
               <FooterLink href="/accessibility">Accessibility</FooterLink>
