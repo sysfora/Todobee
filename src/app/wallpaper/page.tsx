@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import { WallpaperPage } from "@/views/wallpaper";
 
-const title = "Wallpaper - Todobee";
+const title = "To-Do List Wallpaper Maker - Todobee";
 const description =
-  "Create beautiful wallpapers for your desktop or mobile device with todolist so you can stay organized and productive.";
-
+  "Turn your screen into a space for productivity. Create beautiful, personalized to-do list wallpapers for your desktop or mobile device to stay organized, focused, and inspired every day.";
 export const metadata: Metadata = {
   title: { absolute: title },
   description,
